@@ -84,9 +84,7 @@ A logic-based puzzle game developed in C as a four-member team project.
 ## 📫 Let's Connect
 
 - GitHub: [Ananyaa-Ambuj](https://github.com/Ananyaa-Ambuj)
-- LinkedIn: [www.linkedin.com/in/ananyaa-ambuj
-Vanity URL name
-]
+- LinkedIn: [www.linkedin.com/in/ananyaa-ambuj]
 - Portfolio: Coming soon
 
 ---
