@@ -1,81 +1,94 @@
-# 💫 About Me:
-Hi, I'm Ananyaa Ambuj 
-<br><br>I am a first-year B.Tech student in the Department of Electronics and Communication Engineering at IIT Bhilai. 
+# Hey, I'm Ananyaa Ambuj! 👋
 
-## 🌐 Socials:
-📫 Connect with me on LinkedIn!
+### ECE Undergraduate @ IIT Bhilai | Developer | Curious Problem Solver
 
+I enjoy turning ideas into working projects, exploring technology, and learning by building.
 
-## 💻 Tech Stack
-
-### Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-### Currently Exploring
-![Artificial Intelligence](https://img.shields.io/badge/AI-8A2BE2?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Data Structures & Algorithms](https://img.shields.io/badge/DSA-228B22?style=for-the-badge)
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Ananyaa-Ambuj&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Statistics"
-  />
-</p>
+Currently exploring **Software Engineering, AI/ML, and Cybersecurity**, while strengthening my programming and problem-solving foundations.
 
 ---
 
-## 💻 Most Used Languages
+## 🚀 About Me
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ananyaa-Ambuj&layout=compact&theme=tokyonight&langs_count=8&hide_border=true"
-    alt="Most Used Languages"
-  />
-</p>
+- 🎓 B.Tech Electronics & Communication Engineering student at IIT Bhilai.
+- 💻 Interested in software development, AI/ML, and cybersecurity.
+- 🔍 Enjoy solving problems and understanding how things work.
+- 🤝 Love collaborating on projects, hackathons, and open-source initiatives.
+- 🌱 Believe in learning by building, experimenting, and improving.
+
+## 🛠️ Tech Stack
+
+**Languages:** C | C++ | Python | JavaScript
+
+**Web Development:** HTML | CSS | JavaScript
+
+**Tools:** Git | GitHub | VS Code
+
+## 💡 Featured Projects
+
+### 🔐 SIH 2026 – ByteHackerz
+[View Repository](https://github.com/Ananyaa-Ambuj/SIH26171-ByteHackerz)
+
+Smart India Hackathon project focused on developing a data sanitisation browser extension for agentic AI systems.
+
+- Contributed to project implementation.
+- Explored browser-based data processing and privacy-focused development.
+
+### 🐾 Virtual Pet
+[View Repository](https://github.com/Ananyaa-Ambuj/VIRTUAL_PET)
+
+A virtual pet project exploring interactive application development.
+
+- Worked on developing a virtual pet application.
+- Explored application logic and interactive functionality.
+
+### 🌐 College ESS – College Events Portal
+[View Repository](https://github.com/HasNetwork/College-ESS)
+
+A college events management portal designed to help students manage and explore college events.
+
+- Contributed to frontend development.
+- Collaborated with a team during Hacktoberfest.
+- Received a **Special Mention at Hacktoberfest**.
+
+### 👑 Queens – Logic Puzzle Game
+[View Repository](https://github.com/Ananyaa-Ambuj/Mini-Project_QUEENS)
+
+A logic-based puzzle game developed in C as a four-member team project.
+
+- Worked on player-related functionality.
+- Implemented game interactions and contributed to the overall game logic.
 
 ---
 
+## 🏆 Achievements
 
+- 🥇 Gold Medal – IIT Bhilai Fresher Tournament, Table Tennis Singles.
+- 🚀 Smart India Hackathon participant.
+- 🌐 Special Mention – Hacktoberfest.
+- 🤝 Experience collaborating on academic and hackathon projects.
 
-## 🏆 GitHub Trophies
+## 🌱 Currently Exploring
 
-<p align="center">
-  <img src="./profile/trophy.svg" alt="GitHub Trophies" />
-</p>
+- Cybersecurity and secure software development.
+- Data Structures and Algorithms.
+- Software Engineering.
+- AI/ML and intelligent applications.
 
+## 🎯 Beyond Coding
 
-## 📈 Contribution Activity
+🏓 Table Tennis | 🏸 Badminton | ⚡ Harry Potter | 🧮 Mathematics & Physics | 🐶 Dogs
 
-Check out my GitHub contribution calendar below!
+---
 
+## 📫 Let's Connect
 
+- GitHub: [Ananyaa-Ambuj](https://github.com/Ananyaa-Ambuj)
+- LinkedIn: [www.linkedin.com/in/ananyaa-ambuj
+Vanity URL name
+]
+- Portfolio: Coming soon
 
+---
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ananyaa-Ambuj&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Ananyaa-Ambuj&color=blue"
-    alt="Profile Views"
-  />
-</p>
-
-
+### 🏔️ Stay curious. Keep building. Keep climbing.
