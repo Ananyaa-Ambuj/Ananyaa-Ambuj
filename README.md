@@ -34,14 +34,6 @@ Smart India Hackathon project focused on developing a data sanitisation browser 
 - Contributed to project implementation.
 - Explored browser-based data processing and privacy-focused development.
 
-### 🐾 Virtual Pet
-[View Repository](https://github.com/Ananyaa-Ambuj/VIRTUAL_PET)
-
-A virtual pet project exploring interactive application development.
-
-- Worked on developing a virtual pet application.
-- Explored application logic and interactive functionality.
-
 ### 🌐 College ESS – College Events Portal
 [View Repository](https://github.com/HasNetwork/College-ESS)
 
